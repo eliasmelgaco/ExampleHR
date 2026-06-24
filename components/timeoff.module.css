@@ -1,0 +1,293 @@
+.page {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 1.5rem 2rem 3rem;
+  color: #1a1a1a;
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #e3e3e3;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+}
+.header h1 {
+  font-size: 1.4rem;
+  margin: 0;
+}
+.nav {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.85rem;
+}
+
+.section {
+  margin-top: 1.75rem;
+}
+.sectionTitle {
+  font-size: 1rem;
+  margin: 0 0 0.75rem;
+  opacity: 0.8;
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.5rem;
+  font-size: 0.85rem;
+  border: 1px solid transparent;
+}
+.bannerInfo {
+  background: #eef3fc;
+  border-color: #c7d8f7;
+  color: #234a8a;
+}
+.bannerSuccess {
+  background: #e7f7ec;
+  border-color: #b6e3c4;
+  color: #145a26;
+}
+.bannerError {
+  background: #fdecec;
+  border-color: #f3c2c2;
+  color: #8a1f1f;
+}
+.bannerWarning {
+  background: #fff8e1;
+  border-color: #f0d68a;
+  color: #7a5d00;
+}
+.bannerClose {
+  border: none;
+  background: transparent;
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  color: inherit;
+  opacity: 0.7;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.muted {
+  opacity: 0.6;
+  font-size: 0.9rem;
+}
+.errorText {
+  color: #8a1f1f;
+  font-size: 0.85rem;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #e3e3e3;
+  border-radius: 0.6rem;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.label {
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+.input,
+.select {
+  padding: 0.4rem 0.5rem;
+  border: 1px solid #c9c9c9;
+  border-radius: 0.4rem;
+  font: inherit;
+  background: #fff;
+}
+.input {
+  width: 6rem;
+}
+
+.button {
+  padding: 0.45rem 0.9rem;
+  border: 1px solid #c9c9c9;
+  border-radius: 0.4rem;
+  background: #f4f4f4;
+  font: inherit;
+  cursor: pointer;
+}
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.buttonPrimary {
+  background: #1f6feb;
+  border-color: #1f6feb;
+  color: #fff;
+}
+.buttonDanger {
+  background: #fff;
+  border-color: #e0b4b4;
+  color: #8a1f1f;
+}
+
+.row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.listItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #e3e3e3;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+}
+.statusBadge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+  background: #ececec;
+  color: #444;
+}
+.statusPending {
+  background: #fff3cd;
+  color: #7a5d00;
+}
+.statusAccepted {
+  background: #d8f5dd;
+  color: #145a26;
+}
+.statusRejected {
+  background: #fde0e0;
+  color: #8a1f1f;
+}
+.statusDenied {
+  background: #ececec;
+  color: #555;
+}
+
+.queue {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.approval {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #e3e3e3;
+  border-radius: 0.6rem;
+}
+.approvalHead {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-weight: 600;
+}
+.approvalMeta {
+  font-size: 0.8rem;
+  opacity: 0.75;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+/* Section header with an action on the right (Balances + "Request time off"). */
+.sectionHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+.sectionHead h2 {
+  margin: 0;
+}
+
+/* Request-time-off modal. */
+.dialog {
+  border: none;
+  border-radius: 0.75rem;
+  padding: 0;
+  max-width: 28rem;
+  width: calc(100% - 2rem);
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.25);
+}
+.dialog::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+}
+.dialogBody {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem 1.5rem;
+  color: #1a1a1a;
+  background: #fff;
+}
+.dialogTitle {
+  margin: 0;
+  font-size: 1.1rem;
+}
+.dialogRow {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.preview {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.85rem 1rem;
+  border: 1px dashed #c9c9c9;
+  border-radius: 0.6rem;
+  background: #fafaf8;
+}
+.previewRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.95rem;
+}
+.previewLabel {
+  opacity: 0.7;
+}
+.previewValue {
+  font-weight: 700;
+}
+.previewNegative {
+  color: #8a1f1f;
+}
+.dialogActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}

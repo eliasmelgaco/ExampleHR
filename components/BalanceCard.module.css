@@ -1,0 +1,126 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  width: 16rem;
+  padding: 1rem;
+  border: 2px solid #d3d3d3;
+  border-radius: 0.75rem;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+/* Visual vocabulary: border weight encodes confirmation. */
+.solid {
+  border-style: solid;
+}
+.dashed {
+  border-style: dashed;
+}
+
+/* Yellow highlight = an upstream mutation touched the base underneath. */
+.highlight {
+  background: #fff8e1;
+  border-color: #f0c000;
+}
+
+/* Conflicted = base dropped below pending; never shown negative. */
+.conflicted {
+  border-color: #e0a000;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.cell {
+  display: flex;
+  flex-direction: column;
+}
+.cellType {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.cellMeta {
+  font-size: 0.72rem;
+  opacity: 0.6;
+}
+
+.badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: #ececec;
+  color: #444;
+  white-space: nowrap;
+}
+.badge[data-badge="synced"] {
+  background: #d8f5dd;
+  color: #145a26;
+}
+.badge[data-badge="optimistic-pending"] {
+  background: #fff3cd;
+  color: #7a5d00;
+}
+.badge[data-badge="refreshed-mid-session"] {
+  background: #fff8e1;
+  color: #7a5d00;
+}
+.badge[data-badge="stale"] {
+  background: #e7eefc;
+  color: #234a8a;
+}
+.badge[data-badge="hcm-rejected"],
+.badge[data-badge="base-dropped/rebase"] {
+  background: #fde0e0;
+  color: #8a1f1f;
+}
+
+.body {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+.displayed {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.unit {
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+.placeholder {
+  font-size: 2rem;
+  opacity: 0.3;
+}
+.was {
+  font-size: 0.8rem;
+  opacity: 0.55;
+  text-decoration: line-through;
+  margin-left: 0.25rem;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.75rem;
+  font-size: 0.72rem;
+}
+.pending {
+  color: #7a5d00;
+  font-weight: 600;
+}
+.conflictNote {
+  color: #8a1f1f;
+  font-weight: 600;
+}
+.asOf {
+  opacity: 0.5;
+  margin-left: auto;
+}

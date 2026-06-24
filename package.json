@@ -1,0 +1,49 @@
+{
+  "name": "examplehr-timeoff",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "verify": "npm run lint && npm run typecheck && npm run coverage && npm run build",
+    "test-storybook": "test-storybook",
+    "test-storybook:ci": "concurrently -k -s first -n SB,TEST \"npm run build-storybook --quiet && npx http-server storybook-static --port 6006 --silent\" \"wait-on tcp:127.0.0.1:6006 && npm run test-storybook\"",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "5.101.1",
+    "next": "16.2.9",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@storybook/nextjs": "10.4.6",
+    "@storybook/test-runner": "0.24.4",
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "16.3.2",
+    "@types/node": "20.19.43",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.3",
+    "@vitest/coverage-v8": "4.1.9",
+    "concurrently": "10.0.3",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.9",
+    "eslint-plugin-storybook": "10.4.6",
+    "http-server": "14.1.1",
+    "jsdom": "29.1.1",
+    "playwright": "1.61.1",
+    "storybook": "10.4.6",
+    "typescript": "5.9.3",
+    "vitest": "4.1.9",
+    "wait-on": "9.0.10"
+  }
+}
